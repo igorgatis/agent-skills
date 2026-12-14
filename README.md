@@ -27,12 +27,12 @@ auto_sync = true
 prune = true
 
 [skills.mise]
-source = "github:flipflopworks/agent-skills"
+source = "github:igorgatis/agent-skills"
 path = "skills/mise"
 version = "1.0.0"
 
 [skills.gcloud]
-source = "github:flipflopworks/agent-skills"
+source = "github:igorgatis/agent-skills"
 path = "skills/gcloud"
 version = "1.0.0"
 ```
